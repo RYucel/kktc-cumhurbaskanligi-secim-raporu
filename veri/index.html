@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Veri Dosyaları · 2020 Cumhurbaşkanlığı Seçim Raporu</title>
+<meta name="description" content="2020 Cumhurbaşkanlığı Seçim Raporu'nun CSV, JSON ve XLSX veri dosyaları: 738 + 777 sandık, 238 mahalle, adaylar ve 2015/2025 karşılaştırmaları.">
+<style>
+:root{--bg-paper:#fafaf7;--bg-surface:#ffffff;--bg-subtle:#f1efe7;--ink:#1a1a18;--ink-muted:#6f6e67;--ink-sec:#45443f;--border:#d8d4c8;--yellow:#fff200;--teal:#0f5e4e;--red:#991b1b;--soft-red:#fdeceb}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;background:var(--bg-paper);color:var(--ink);line-height:1.5;-webkit-font-smoothing:antialiased}
+a{color:var(--teal)}
+.top-rule{height:5px;background:var(--ink);position:relative}
+.top-rule::before{content:"";position:absolute;left:0;top:5px;width:240px;height:4px;background:var(--yellow)}
+.wrap{max-width:1080px;margin:0 auto;padding:22px 20px 34px}
+header{display:flex;justify-content:space-between;align-items:flex-end;gap:14px 24px;flex-wrap:wrap;padding-bottom:16px;border-bottom:1px solid var(--border)}
+.kicker{display:inline-block;background:var(--yellow);border:1.5px solid var(--ink);border-radius:4px;padding:2px 8px;font-size:11px;font-weight:800;letter-spacing:.04em;margin-bottom:8px}
+h1{font-size:1.72rem;font-weight:900;letter-spacing:-.025em;line-height:1.15}
+.sub{color:var(--ink-sec);font-size:.9rem;margin-top:6px;max-width:720px}
+.back{display:inline-flex;align-items:center;gap:6px;background:var(--ink);color:var(--yellow);text-decoration:none;font-weight:800;font-size:.82rem;padding:8px 14px;border-radius:8px;white-space:nowrap}
+.back:hover{background:#2c2c28}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:18px 0 4px}
+.card{background:var(--bg-surface);border:1px solid var(--border);border-radius:8px;padding:10px 12px;min-width:0}
+.card .v{font-size:1.28rem;font-weight:900;letter-spacing:-.02em;line-height:1.2}
+.card .l{font-size:.7rem;font-weight:700;color:var(--ink-muted);text-transform:uppercase;letter-spacing:.03em;margin-top:3px;line-height:1.35}
+section{margin-top:26px}
+h2{font-size:1.1rem;font-weight:900;letter-spacing:-.015em;padding-bottom:7px;border-bottom:2px solid var(--ink);margin-bottom:12px}
+.tbl-wrap{overflow-x:auto;border:1px solid var(--border);border-radius:10px;background:var(--bg-surface)}
+table{border-collapse:collapse;width:100%;font-size:.82rem;min-width:760px}
+th{background:var(--bg-subtle);color:var(--ink-sec);font-size:.67rem;text-transform:uppercase;letter-spacing:.04em;text-align:left;padding:9px 11px;border-bottom:1px solid var(--border);white-space:nowrap}
+td{padding:9px 11px;border-bottom:1px solid #ece8dd;vertical-align:top}
+tr:last-child td{border-bottom:0}
+td.file{white-space:nowrap;font-weight:700}
+td.file a{font-family:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace;font-size:.77rem;text-decoration:none;border-bottom:1px solid #9bc2b8}
+td.file a:hover{border-bottom-color:var(--teal)}
+td.num{white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--ink-sec);text-align:right}
+th.num{text-align:right}
+.desc{color:var(--ink-sec)}
+.note{font-size:.78rem;color:var(--ink-sec);line-height:1.55;margin-top:10px;background:var(--bg-subtle);border:1px solid var(--border);border-radius:8px;padding:10px 12px}
+.xlsx-box{background:var(--bg-surface);border:1px solid var(--border);border-radius:10px;padding:13px 15px}
+.xlsx-head{display:flex;align-items:center;justify-content:space-between;gap:8px 16px;flex-wrap:wrap}
+.xlsx-link{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-weight:700;font-size:.86rem;text-decoration:none;border-bottom:1px solid #9bc2b8}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:11px}
+.chip{display:inline-flex;gap:6px;align-items:baseline;background:var(--bg-subtle);border:1px solid var(--border);border-radius:999px;padding:3px 10px;font-size:.73rem;font-weight:700;color:var(--ink-sec)}
+.chip span{font-weight:600;color:var(--ink-muted)}
+ul.small{margin:8px 0 0 18px;font-size:.8rem;color:var(--ink-sec);line-height:1.6}
+p.body{font-size:.84rem;color:var(--ink-sec);line-height:1.65}
+p.body + p.body{margin-top:8px}
+.warn{background:var(--soft-red);border:1px solid #efc1bc;border-radius:8px;padding:10px 12px;font-size:.79rem;color:#5c1712;line-height:1.55;margin-top:10px}
+.warn b{color:var(--red)}
+footer{margin-top:30px;padding-top:14px;border-top:1px solid var(--border);font-size:.73rem;color:var(--ink-muted);display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+footer a{color:var(--ink-sec);font-weight:700}
+@media (max-width:760px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}h1{font-size:1.45rem}.wrap{padding:16px 13px 28px}.card .v{font-size:1.15rem}}
+@media print{.back{display:none}.wrap{max-width:none}}
+</style>
+</head>
+<body>
+<div class="top-rule"></div>
+<div class="wrap">
+<header>
+  <div>
+    <span class="kicker">AÇIK VERİ · İNDİRİLEBİLİR DOSYALAR</span>
+    <h1>Raporun veri dosyaları</h1>
+    <p class="sub">2020 Cumhurbaşkanlığı Seçimi (1. ve 2. tur), 2015 → 2020 ve 2020 → 2025 mahalle karşılaştırmaları; sandık, mahalle, ilçe ve aday tabloları ile özet JSON.</p>
+  </div>
+  <a class="back" href="../">← Rapora dön</a>
+</header>
+<div class="cards">
+  <div class="card"><div class="v">738</div><div class="l">2020 sandık (1. + 2. tur)</div></div>
+  <div class="card"><div class="v">777</div><div class="l">2025 tek tur sandık</div></div>
+  <div class="card"><div class="v">238</div><div class="l">mahalle · 6 ilçe · 19 bölge</div></div>
+  <div class="card"><div class="v">9 CSV · JSON · XLSX</div><div class="l">indirilebilir dosya</div></div>
+</div>
+<section>
+  <h2>CSV ve JSON dosyaları</h2>
+  <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>Dosya</th><th>İçerik</th><th class="num">Satır</th><th class="num">Sütun</th><th class="num">Boyut</th></tr></thead>
+      <tbody>
+        <tr><td class="file"><a href="2020_sandik.csv" download>2020_sandik.csv</a></td><td class="desc">2020 1. ve 2. tur — sandık bazında kayıtlı, kullanan, geçerli/geçersiz, aday oyları, katılım ve iki aday payı (738 sandık)</td><td class="num">738</td><td class="num">49</td><td class="num">178,6 KB</td></tr>
+        <tr><td class="file"><a href="2020_mahalle.csv" download>2020_mahalle.csv</a></td><td class="desc">2020 1. ve 2. tur — mahalle düzeyinde toplamlar, aday oyları ve oranlar (238 mahalle)</td><td class="num">238</td><td class="num">53</td><td class="num">64,0 KB</td></tr>
+        <tr><td class="file"><a href="2020_ilce.csv" download>2020_ilce.csv</a></td><td class="desc">2020 1. ve 2. tur — 6 ilçe toplamı, katılım ve iki aday payı</td><td class="num">6</td><td class="num">26</td><td class="num">1,4 KB</td></tr>
+        <tr><td class="file"><a href="2015_2020_mahalle.csv" download>2015_2020_mahalle.csv</a></td><td class="desc">2015 2. tur → 2020 2. tur — Akıncı ve UBP adayı (Eroğlu → Tatar) mahalle karşılaştırması (238 mahalle)</td><td class="num">238</td><td class="num">42</td><td class="num">53,7 KB</td></tr>
+        <tr><td class="file"><a href="2020_adaylar.csv" download>2020_adaylar.csv</a></td><td class="desc">2015 ve 2020 cumhurbaşkanlığı aday oyları (2015 1T/2T, 2020 1T/2T; 22 satır)</td><td class="num">22</td><td class="num">7</td><td class="num">1,5 KB</td></tr>
+        <tr><td class="file"><a href="2025_sandik.csv" download>2025_sandik.csv</a></td><td class="desc">2025 tek tur (19 Ekim 2025) — sandık bazında 8 adayın oyu, katılım, geçerli/geçersiz (777 sandık)</td><td class="num">777</td><td class="num">27</td><td class="num">116,2 KB</td></tr>
+        <tr><td class="file"><a href="2025_mahalle.csv" download>2025_mahalle.csv</a></td><td class="desc">2025 tek tur — mahalle düzeyinde toplamlar ve aday oyları (238 mahalle)</td><td class="num">238</td><td class="num">24</td><td class="num">27,3 KB</td></tr>
+        <tr><td class="file"><a href="2025_2020_mahalle.csv" download>2025_2020_mahalle.csv</a></td><td class="desc">2020 2. tur → 2025 tek tur — Erhürman ve Tatar için mahalle karşılaştırması (238 mahalle)</td><td class="num">238</td><td class="num">36</td><td class="num">49,5 KB</td></tr>
+        <tr><td class="file"><a href="2025_adaylar.csv" download>2025_adaylar.csv</a></td><td class="desc">2025 tek tur — 8 adayın oyu ve geçerli oy payı</td><td class="num">8</td><td class="num">7</td><td class="num">0,6 KB</td></tr>
+        <tr><td class="file"><a href="ozet.json" download>ozet.json</a></td><td class="desc">Raporun hesaplanmış özeti: meta, toplamlar, adaylar, mahalle/sandık/ilçe/bölge kayıtları, harita metrikleri ve QA kontrolleri</td><td class="num">—</td><td class="num">—</td><td class="num">916,0 KB</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="note"><b>Biçim:</b> CSV dosyaları UTF-8 (BOM'lu), virgül ayraçlı ve başlık satırlıdır; Excel'de doğrudan açılır. Sayısal ifadeler resmî kaynak toplamlarından hesaplanmıştır; ilçe ve ülke toplamları sum/sum'dur, oranların ortalaması alınmaz. Özet JSON, raporun taşıdığı tüm metrikleri ve doğrulama sonuçlarını içerir.</p>
+</section>
+<section>
+  <h2>Excel çalışma kitabı</h2>
+  <div class="xlsx-box">
+    <div class="xlsx-head"><a class="xlsx-link" href="../2020_Secim_Verileri.xlsx" download>2020_Secim_Verileri.xlsx</a><span class="desc">502,0 KB · 10 sayfa</span></div>
+    <div class="chips"><span class="chip">2020_Sandik <span>738 satır</span></span><span class="chip">2020_Mahalle <span>238 satır</span></span><span class="chip">2020_Ilce <span>6 satır</span></span><span class="chip">2015_2020_Mahalle <span>238 satır</span></span><span class="chip">2020_Adaylar <span>22 satır</span></span><span class="chip">2025_Sandik <span>777 satır</span></span><span class="chip">2025_Mahalle <span>238 satır</span></span><span class="chip">2025_2020_Mahalle <span>238 satır</span></span><span class="chip">2025_Adaylar <span>8 satır</span></span><span class="chip">Yontem <span>73 satır</span></span></div>
+  </div>
+  <ul class="small">
+    <li>2020 toplamları 738 sandık, 2015 karşılaştırması 693 sandık, 2025 tek turu 777 sandıktan oluşur; yıllar arası karşılaştırmalar mahalle düzeyindedir.</li>
+    <li>2015 ve 2020 kaynak aday etiketleri (ör. Eroğlu için BAĞ, Tatar için BAĞ 6) olduğu gibi korunmuştur.</li>
+    <li>Veri kalitesi uyarıları silinmemiş, ilgili satırlar işaretlenmiştir; ayrıntılar rapordaki “Yöntem ve Kaynaklar” bölümündedir.</li>
+  </ul>
+</section>
+<section>
+  <h2>Kullanım ve sınırlar</h2>
+  <p class="body">Dosyaları doğrudan indirebilir, kendi analizinizde kullanabilir veya raporun hesaplarını doğrulamak için karşılaştırabilirsiniz. Raporun tamamı tek dosyalık çevrimdışı HTML'dir; harita, sandık tablosu, sıralamalar ve yorum blokları tarayıcıda çalışır. Paylaşırken rapor başlığını ve bağlantıyı belirtmeniz yeterlidir.</p>
+  <p class="body">2015'te 693, 2020'de 738, 2025'te 777 sandık vardır; sandık numaraları yıllar arasında örtüşmediği için dönemler arası karşılaştırmalar mahalle düzeyindedir. 2020 1. tur ikili payı yalnızca Akıncı ve Tatar oyları üzerinden, 2025 ikili payı yalnızca Erhürman ve Tatar oyları üzerinden hesaplanır; ayrıntılar ve dışarıda kalan aday oyları raporda açıklanmıştır.</p>
+  <div class="warn"><b>Veri kalitesi:</b> Bazı sandık satırları kaynak belgelerdeki tutarsızlıklar nedeniyle uyarılıdır (ör. 2020 1. tur Girne 49 Dikmen-Güngör; 2025 Lefkoşa 116 Göçmenköy ve Girne 42 Dikmen-Güngör). Hiçbir satır silinmemiş veya düzeltilmemiştir; ayrıntılar raporda ve <code>ozet.json</code> içindeki QA kayıtlarındadır.</div>
+</section>
+<footer>
+  <span>2020 Cumhurbaşkanlığı Seçim Raporu · veri dosyaları</span>
+  <span><a href="../">Rapora dön</a></span>
+</footer>
+</div>
+</body>
+</html>
