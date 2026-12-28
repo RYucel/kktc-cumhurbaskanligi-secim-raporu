@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Veri Dosyaları · 2020 Cumhurbaşkanlığı Seçim Raporu</title>
-<meta name="description" content="2020 Cumhurbaşkanlığı Seçim Raporu'nun CSV, JSON ve XLSX veri dosyaları: 738 + 777 sandık, 238 mahalle, adaylar ve 2015/2025 karşılaştırmaları.">
+<title>Veri Dosyaları · 2020 ve 2025 Cumhurbaşkanlığı Seçim Raporları</title>
+<meta name="description" content="2020 ve 2025 Cumhurbaşkanlığı Seçim Raporları'nın CSV, JSON ve XLSX veri dosyaları: 738 + 777 sandık, 238 mahalle, adaylar, 2015/2020/2025 karşılaştırmaları.">
 <style>
 :root{--bg-paper:#fafaf7;--bg-surface:#ffffff;--bg-subtle:#f1efe7;--ink:#1a1a18;--ink-muted:#6f6e67;--ink-sec:#45443f;--border:#d8d4c8;--yellow:#fff200;--teal:#0f5e4e;--red:#991b1b;--soft-red:#fdeceb}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -18,8 +18,11 @@ header{display:flex;justify-content:space-between;align-items:flex-end;gap:14px 
 .kicker{display:inline-block;background:var(--yellow);border:1.5px solid var(--ink);border-radius:4px;padding:2px 8px;font-size:11px;font-weight:800;letter-spacing:.04em;margin-bottom:8px}
 h1{font-size:1.72rem;font-weight:900;letter-spacing:-.025em;line-height:1.15}
 .sub{color:var(--ink-sec);font-size:.9rem;margin-top:6px;max-width:720px}
+.backs{display:flex;gap:8px;flex-wrap:wrap}
 .back{display:inline-flex;align-items:center;gap:6px;background:var(--ink);color:var(--yellow);text-decoration:none;font-weight:800;font-size:.82rem;padding:8px 14px;border-radius:8px;white-space:nowrap}
 .back:hover{background:#2c2c28}
+.back.alt{background:var(--bg-surface);color:var(--ink);border:1.5px solid var(--ink)}
+.back.alt:hover{background:var(--bg-subtle)}
 .cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:18px 0 4px}
 .card{background:var(--bg-surface);border:1px solid var(--border);border-radius:8px;padding:10px 12px;min-width:0}
 .card .v{font-size:1.28rem;font-weight:900;letter-spacing:-.02em;line-height:1.2}
@@ -62,9 +65,12 @@ footer a{color:var(--ink-sec);font-weight:700}
   <div>
     <span class="kicker">AÇIK VERİ · İNDİRİLEBİLİR DOSYALAR</span>
     <h1>Raporun veri dosyaları</h1>
-    <p class="sub">2020 Cumhurbaşkanlığı Seçimi (1. ve 2. tur), 2015 → 2020 ve 2020 → 2025 mahalle karşılaştırmaları; sandık, mahalle, ilçe ve aday tabloları ile özet JSON.</p>
+    <p class="sub">2020 (1. ve 2. tur) ve 2025 (tek tur) Cumhurbaşkanlığı Seçimleri; 2015 → 2020 ve 2020 → 2025 mahalle karşılaştırmaları, sandık, mahalle, ilçe ve aday tabloları ile özet JSON.</p>
   </div>
-  <a class="back" href="../">← Rapora dön</a>
+  <div class="backs">
+    <a class="back" href="../index.html">← 2020 Raporu</a>
+    <a class="back alt" href="../2025.html">← 2025 Raporu</a>
+  </div>
 </header>
 <div class="cards">
   <div class="card"><div class="v">738</div><div class="l">2020 sandık (1. + 2. tur)</div></div>
@@ -87,7 +93,7 @@ footer a{color:var(--ink-sec);font-weight:700}
         <tr><td class="file"><a href="2025_mahalle.csv" download>2025_mahalle.csv</a></td><td class="desc">2025 tek tur — mahalle düzeyinde toplamlar ve aday oyları (238 mahalle)</td><td class="num">238</td><td class="num">24</td><td class="num">27,3 KB</td></tr>
         <tr><td class="file"><a href="2025_2020_mahalle.csv" download>2025_2020_mahalle.csv</a></td><td class="desc">2020 2. tur → 2025 tek tur — Erhürman ve Tatar için mahalle karşılaştırması (238 mahalle)</td><td class="num">238</td><td class="num">36</td><td class="num">49,5 KB</td></tr>
         <tr><td class="file"><a href="2025_adaylar.csv" download>2025_adaylar.csv</a></td><td class="desc">2025 tek tur — 8 adayın oyu ve geçerli oy payı</td><td class="num">8</td><td class="num">7</td><td class="num">0,6 KB</td></tr>
-        <tr><td class="file"><a href="ozet.json" download>ozet.json</a></td><td class="desc">Raporun hesaplanmış özeti: meta, toplamlar, adaylar, mahalle/sandık/ilçe/bölge kayıtları, harita metrikleri ve QA kontrolleri</td><td class="num">—</td><td class="num">—</td><td class="num">916,0 KB</td></tr>
+        <tr><td class="file"><a href="ozet.json" download>ozet.json</a></td><td class="desc">Raporun hesaplanmış özeti: meta, toplamlar, adaylar, mahalle/sandık/ilçe/bölge kayıtları, harita metrikleri ve QA kontrolleri</td><td class="num">—</td><td class="num">—</td><td class="num">920,7 KB</td></tr>
       </tbody>
     </table>
   </div>
@@ -112,8 +118,8 @@ footer a{color:var(--ink-sec);font-weight:700}
   <div class="warn"><b>Veri kalitesi:</b> Bazı sandık satırları kaynak belgelerdeki tutarsızlıklar nedeniyle uyarılıdır (ör. 2020 1. tur Girne 49 Dikmen-Güngör; 2025 Lefkoşa 116 Göçmenköy ve Girne 42 Dikmen-Güngör). Hiçbir satır silinmemiş veya düzeltilmemiştir; ayrıntılar raporda ve <code>ozet.json</code> içindeki QA kayıtlarındadır.</div>
 </section>
 <footer>
-  <span>2020 Cumhurbaşkanlığı Seçim Raporu · veri dosyaları</span>
-  <span><a href="../">Rapora dön</a></span>
+  <span>KKTC Cumhurbaşkanlığı Seçim Raporları (2020 &amp; 2025) · veri dosyaları</span>
+  <span><a href="../index.html">2020 Raporu</a> · <a href="../2025.html">2025 Raporu</a></span>
 </footer>
 </div>
 </body>

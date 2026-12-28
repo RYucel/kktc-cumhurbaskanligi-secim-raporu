@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-25 13:45",
+    "generatedAt": "2026-12-28 09:03",
     "districtOrder": [
       "Lefkoşa",
       "Gazimağusa",
@@ -178,6 +178,91 @@
           "#1d4ed8"
         ],
         "desc": "2020 2. tur katılım oranı − 2015 2. tur katılım oranı (puan). Mahalle düzeyi karşılaştırma."
+      },
+      {
+        "id": "twoE25",
+        "group": "2025 tek tur",
+        "label": "Erhürman ikili payı (2025)",
+        "short": "Erhürman ikili payı",
+        "type": "seq",
+        "unit": "%",
+        "min": 10,
+        "max": 90,
+        "stops": [
+          "#f2f7f5",
+          "#a7d8cd",
+          "#3d9b8a",
+          "#0f5e4e"
+        ],
+        "desc": "2025 tek tur: Erhürman / (Erhürman + Tatar) × 100. 2025'te 8 aday vardı; altı adayın 1.988 oyu (%1,43) ikili pay dışındadır."
+      },
+      {
+        "id": "twoT25",
+        "group": "2025 tek tur",
+        "label": "Tatar ikili payı (2025)",
+        "short": "Tatar ikili payı",
+        "type": "seq",
+        "unit": "%",
+        "min": 10,
+        "max": 90,
+        "stops": [
+          "#fdf5ed",
+          "#f4c69d",
+          "#dd8b4c",
+          "#b45309"
+        ],
+        "desc": "2025 tek tur: Tatar / (Erhürman + Tatar) × 100. Altı adayın oyu ikili pay dışındadır."
+      },
+      {
+        "id": "shareE25",
+        "group": "2025 tek tur",
+        "label": "Erhürman geçerli oy payı (2025)",
+        "short": "Erhürman geçerli payı",
+        "type": "seq",
+        "unit": "%",
+        "min": 10,
+        "max": 90,
+        "stops": [
+          "#f2f7f5",
+          "#a7d8cd",
+          "#3d9b8a",
+          "#0f5e4e"
+        ],
+        "desc": "2025 tek tur: Erhürman / geçerli oy × 100. Sekiz adaylı seçimde geçerli pay, ikili paydan farklıdır."
+      },
+      {
+        "id": "shareT25",
+        "group": "2025 tek tur",
+        "label": "Tatar geçerli oy payı (2025)",
+        "short": "Tatar geçerli payı",
+        "type": "seq",
+        "unit": "%",
+        "min": 10,
+        "max": 90,
+        "stops": [
+          "#fdf5ed",
+          "#f4c69d",
+          "#dd8b4c",
+          "#b45309"
+        ],
+        "desc": "2025 tek tur: Tatar / geçerli oy × 100. Sekiz adaylı seçimde geçerli pay, ikili paydan farklıdır."
+      },
+      {
+        "id": "turnout25",
+        "group": "2025 tek tur",
+        "label": "Katılım oranı (2025)",
+        "short": "Katılım 2025",
+        "type": "seq",
+        "unit": "%",
+        "min": 40,
+        "max": 110,
+        "stops": [
+          "#eff4fb",
+          "#a9c4e8",
+          "#5586c9",
+          "#1e3a8a"
+        ],
+        "desc": "2025 tek tur katılım oranı: kullanan / kayıtlı × 100. 777 sandık, 238 mahalle."
       },
       {
         "id": "dTwoE2025",
@@ -599,7 +684,7 @@
     },
     "excluded": [
       "2020_Secim_Sonuclari-1/raporlar ve 2020_secim_sonuclari_2-2 içindeki REFERANDUM PDF'leri (halk oylaması; cumhurbaşkanlığı verisi değildir).",
-      "Cumhurbsk_2015_1tur/Sandik Detaylari.xlsx (yanlış etiketli 2025 verisi; 2015 analizi için kullanılmadı).",
+      "Cumhurbsk_2015_1tur/Sandik Detaylari.xlsx (yanlış etiketli dosya; 2015 analizi için kullanılmadı).",
       "2025 arşivindeki 6 ilçe özet PDF'i (SANDIK_BAZINDA olmayan SECIM_SONUCU) birincil kaynak olarak kullanılmadı; sandık verisi SANDIK_BAZINDA PDF'lerinden, ulusal özet KKTC_GENELI PDF'inden alındı. 2025 Sandik Detaylari.xlsx yalnızca doğrulama içindi."
     ],
     "qaChecks": [
@@ -613,7 +698,7 @@
       "2015 makro toplamlar — 1. tur: kayıtlı 176.916, kullanan 110.303, geçerli 107.741, geçersiz 2.562; 2. tur: kayıtlı 176.980, kullanan 113.478, geçerli 110.795, geçersiz 2.683; Akıncı 67.032, Eroğlu 43.763.",
       "2015 → 2020 UBP adayı — 2015 2. turda UBP adayı Eroğlu 43.763 oy (%39,50 ikili pay) → 2020 2. turda UBP adayı Tatar 67.322 oy (%51,69 ikili pay); ham oy +23.559, ikili pay +12,19 puan. İkili pay 225 mahallede arttı, 13 mahallede düştü (0 aynı); ham oy 227 mahallede arttı, 9 mahallede düştü, 2 mahallede aynı kaldı. 2015'te Eroğlu'nun kazandığı 78 mahalleden 76'sinde 2020'de Tatar, 2'sinde Akıncı kazandı; Tatar ayrıca 2015'te Akıncı'nın kazandığı 159 mahalleden 67'sini ve 2015 beraberliği 1 mahalleyi kazandı.",
       "Harita bağlantısı — 248 poligon, 238 kanonik mahalle ID'si ile eşleştirildi; bilinmeyen ID yok, her mahalle en az bir poligonda yer alır. 16 poligon birden çok mahalleyi kapsar; 23 mahalle birden fazla poligona yayılmıştır. Harita toplamları 238 mahalle tablosundan üretilir.",
-      "Kapsam — 2020 için yalnızca adı 'CUMHURBASKANLIGI' geçen sandık ve özet PDF'leri kullanıldı; REFERANDUM PDF'leri hariç tutuldu. 2015 için yalnızca gerçek .xls çalışma kitapları (1. ve 2. tur) kullanıldı; yanlış etiketli 2025 'Sandik Detaylari.xlsx' dosyası kullanılmadı.",
+      "Kapsam — 2020 için yalnızca adı 'CUMHURBASKANLIGI' geçen sandık ve özet PDF'leri kullanıldı; REFERANDUM PDF'leri hariç tutuldu. 2015 için yalnızca gerçek .xls çalışma kitapları (1. ve 2. tur) kullanıldı; yanlış etiketli 'Sandik Detaylari.xlsx' dosyası 2015 analizi için kullanılmadı.",
       "Değer bütünlüğü — 738 sandık satırı ve 238 mahalle satırında eksik/NaN değer yok (sandık NaN: 0, mahalle NaN: 0); tekrarlanan anahtar yok (sandık: 0, mahalle: 0). Tüm oranlar sum/sum hesaplanmıştır.",
       "2025 tek tur (19 Ekim 2025) — SecimSonuclari-1.zip içindeki 6 ilçe SANDIK_BAZINDA CUMHURBASKANLIGI PDF'i, 777 sandık. Kayıtlı 218.313, kullanan 141.504, katılım %64,82, geçerli 138.839, geçersiz 2.665; değerlerin tamamı KKTC_GENELI özet PDF ile (KKTC_GENELI_PUSULA_SIRASI_NA_GORE_SECIM_SONUCU_CUMHURBASKANLIGI (5).pdf) uyumludur.",
       "2025 aday toplamları — Erhürman 87.137 (%62,76 geçerli, %63,67 ikili), Tatar 49.714 (%35,81 geçerli, %36,33 ikili); diğer 6 aday 1.988 oy (%1,43 geçerli). Her 8 adayın toplamı özet PDF'teki aday tablosuyla birebir eşleşir.",
@@ -29238,7 +29323,10 @@
         "twoE15r2": 33.8633,
         "twoT2": 43.8238,
         "twoE25": 69.7799,
-        "twoT25": 30.2201
+        "twoT25": 30.2201,
+        "turnout25": 65.2969,
+        "shareE25": 68.8759,
+        "shareT25": 29.8286
       },
       "w1": "akinci",
       "w2": "akinci",
@@ -29391,7 +29479,10 @@
         "twoE15r2": 43.1316,
         "twoT2": 57.4654,
         "twoE25": 60.5111,
-        "twoT25": 39.4889
+        "twoT25": 39.4889,
+        "turnout25": 63.8545,
+        "shareE25": 59.474,
+        "shareT25": 38.8121
       },
       "w1": "tatar",
       "w2": "tatar",
@@ -29544,7 +29635,10 @@
         "twoE15r2": 38.5472,
         "twoT2": 50.3524,
         "twoE25": 63.7423,
-        "twoT25": 36.2577
+        "twoT25": 36.2577,
+        "turnout25": 63.3847,
+        "shareE25": 63.0405,
+        "shareT25": 35.8584
       },
       "w1": "akinci",
       "w2": "tatar",
@@ -29697,7 +29791,10 @@
         "twoE15r2": 50.1599,
         "twoT2": 70.791,
         "twoE25": 51.6985,
-        "twoT25": 48.3015
+        "twoT25": 48.3015,
+        "turnout25": 65.654,
+        "shareE25": 50.802,
+        "shareT25": 47.4639
       },
       "w1": "tatar",
       "w2": "tatar",
@@ -29850,7 +29947,10 @@
         "twoE15r2": 40.1869,
         "twoT2": 47.5229,
         "twoE25": 63.2033,
-        "twoT25": 36.7967
+        "twoT25": 36.7967,
+        "turnout25": 66.8514,
+        "shareE25": 62.1492,
+        "shareT25": 36.183
       },
       "w1": "akinci",
       "w2": "akinci",
@@ -30003,7 +30103,10 @@
         "twoE15r2": 35.2981,
         "twoT2": 47.4414,
         "twoE25": 62.963,
-        "twoT25": 37.037
+        "twoT25": 37.037,
+        "turnout25": 70.3962,
+        "shareE25": 62.0135,
+        "shareT25": 36.4785
       },
       "w1": "tatar",
       "w2": "akinci",
@@ -30160,7 +30263,10 @@
         "twoE15r2": 42.3685,
         "twoT2": 52.4236,
         "twoE25": 66.9051,
-        "twoT25": 33.0949
+        "twoT25": 33.0949,
+        "turnout25": 74.8336,
+        "shareE25": 65.8098,
+        "shareT25": 32.5531
       },
       "w1": "tatar",
       "w2": "tatar",
@@ -30315,7 +30421,10 @@
         "twoE15r2": 31.5789,
         "twoT2": 42.4139,
         "twoE25": 69.5591,
-        "twoT25": 30.4409
+        "twoT25": 30.4409,
+        "turnout25": 68.3859,
+        "shareE25": 68.7555,
+        "shareT25": 30.0893
       },
       "w1": "akinci",
       "w2": "akinci",
@@ -30470,7 +30579,10 @@
         "twoE15r2": 32.3944,
         "twoT2": 42.1553,
         "twoE25": 70.6716,
-        "twoT25": 29.3284
+        "twoT25": 29.3284,
+        "turnout25": 61.8856,
+        "shareE25": 69.7806,
+        "shareT25": 28.9586
       },
       "w1": "akinci",
       "w2": "akinci",
@@ -30625,7 +30737,10 @@
         "twoE15r2": 47.541,
         "twoT2": 61.0882,
         "twoE25": 59.2417,
-        "twoT25": 40.7583
+        "twoT25": 40.7583,
+        "turnout25": 70.3992,
+        "shareE25": 57.7881,
+        "shareT25": 39.7582
       },
       "w1": "tatar",
       "w2": "tatar",
@@ -30780,7 +30895,10 @@
         "twoE15r2": 40.4912,
         "twoT2": 54.5318,
         "twoE25": 62.2154,
-        "twoT25": 37.7846
+        "twoT25": 37.7846,
+        "turnout25": 58.4204,
+        "shareE25": 61.1516,
+        "shareT25": 37.1385
       },
       "w1": "tatar",
       "w2": "tatar",
@@ -30935,7 +31053,10 @@
         "twoE15r2": 44.1134,
         "twoT2": 56.7516,
         "twoE25": 58.4881,
-        "twoT25": 41.5119
+        "twoT25": 41.5119,
+        "turnout25": 73.3993,
+        "shareE25": 57.4069,
+        "shareT25": 40.7446
       },
       "w1": "tatar",
       "w2": "tatar",
@@ -31090,7 +31211,10 @@
         "twoE15r2": 48.5913,
         "twoT2": 66.3336,
         "twoE25": 54.4943,
-        "twoT25": 45.5057
+        "twoT25": 45.5057,
+        "turnout25": 70.1132,
+        "shareE25": 53.6915,
+        "shareT25": 44.8354
       },
       "w1": "tatar",
       "w2": "tatar",
@@ -31245,7 +31369,10 @@
         "twoE15r2": 42.6056,
         "twoT2": 33.6066,
         "twoE25": 76.6892,
-        "twoT25": 23.3108
+        "twoT25": 23.3108,
+        "turnout25": 73.6342,
+        "shareE25": 74.9175,
+        "shareT25": 22.7723
       },
       "w1": "akinci",
       "w2": "akinci",
@@ -31400,7 +31527,10 @@
         "twoE15r2": 54.8757,
         "twoT2": 83.4365,
         "twoE25": 45.2951,
-        "twoT25": 54.7049
+        "twoT25": 54.7049,
+        "turnout25": 58.5172,
+        "shareE25": 44.5141,
+        "shareT25": 53.7618
       },
       "w1": "tatar",
       "w2": "tatar",
@@ -31555,7 +31685,10 @@
         "twoE15r2": 40.0531,
         "twoT2": 51.8952,
         "twoE25": 65.8464,
-        "twoT25": 34.1536
+        "twoT25": 34.1536,
+        "turnout25": 67.0408,
+        "shareE25": 64.9146,
+        "shareT25": 33.6703
       },
       "w1": "tatar",
       "w2": "tatar",
@@ -31710,7 +31843,10 @@
         "twoE15r2": 37.3455,
         "twoT2": 47.4351,
         "twoE25": 68.75,
-        "twoT25": 31.25
+        "twoT25": 31.25,
+        "turnout25": 75.2052,
+        "shareE25": 67.9861,
+        "shareT25": 30.9028
       },
       "w1": "tatar",
       "w2": "akinci",
@@ -31865,7 +32001,10 @@
         "twoE15r2": 37.2331,
         "twoT2": 48.5108,
         "twoE25": 65.145,
-        "twoT25": 34.855
+        "twoT25": 34.855,
+        "turnout25": 57.0903,
+        "shareE25": 64.5177,
+        "shareT25": 34.5194
       },
       "w1": "akinci",
       "w2": "akinci",
@@ -32020,7 +32159,10 @@
         "twoE15r2": 40.2267,
         "twoT2": 52.4745,
         "twoE25": 61.3991,
-        "twoT25": 38.6009
+        "twoT25": 38.6009,
+        "turnout25": 65.3905,
+        "shareE25": 60.6733,
+        "shareT25": 38.1446
       },
       "w1": "tatar",
       "w2": "tatar",
@@ -32175,7 +32317,10 @@
         "twoE15r2": 40.443,
         "twoT2": 55.1568,
         "twoE25": 58.0675,
-        "twoT25": 41.9325
+        "twoT25": 41.9325,
+        "turnout25": 65.3886,
+        "shareE25": 57.3123,
+        "shareT25": 41.3872
       },
       "w1": "tatar",
       "w2": "tatar",
@@ -32330,7 +32475,10 @@
         "twoE15r2": 54.2615,
         "twoT2": 78.5947,
         "twoE25": 44.5074,
-        "twoT25": 55.4926
+        "twoT25": 55.4926,
+        "turnout25": 62.5338,
+        "shareE25": 43.6325,
+        "shareT25": 54.4017
       },
       "w1": "tatar",
       "w2": "tatar",
@@ -32485,7 +32633,10 @@
         "twoE15r2": 50.8535,
         "twoT2": 72.5253,
         "twoE25": 50.3125,
-        "twoT25": 49.6875
+        "twoT25": 49.6875,
+        "turnout25": 67.9042,
+        "shareE25": 49.4168,
+        "shareT25": 48.8029
       },
       "w1": "tatar",
       "w2": "tatar",
@@ -32640,7 +32791,10 @@
         "twoE15r2": 46.336,
         "twoT2": 63.3574,
         "twoE25": 58.1383,
-        "twoT25": 41.8617
+        "twoT25": 41.8617,
+        "turnout25": 67.1163,
+        "shareE25": 57.2518,
+        "shareT25": 41.2233
       },
       "w1": "tatar",
       "w2": "tatar",
@@ -32795,7 +32949,10 @@
         "twoE15r2": 40.1869,
         "twoT2": 47.5229,
         "twoE25": 63.2033,
-        "twoT25": 36.7967
+        "twoT25": 36.7967,
+        "turnout25": 66.8514,
+        "shareE25": 62.1492,
+        "shareT25": 36.183
       },
       "w1": "akinci",
       "w2": "akinci",
@@ -32950,7 +33107,10 @@
         "twoE15r2": 35.2981,
         "twoT2": 47.4414,
         "twoE25": 62.963,
-        "twoT25": 37.037
+        "twoT25": 37.037,
+        "turnout25": 70.3962,
+        "shareE25": 62.0135,
+        "shareT25": 36.4785
       },
       "w1": "tatar",
       "w2": "akinci",

@@ -1,22 +1,23 @@
-# KKTC 2020 Cumhurbaşkanlığı Seçim Raporu — 1. Tur → 2. Tur, 2015 → 2020 → 2025
+# KKTC Cumhurbaşkanlığı Seçim Raporları — 2020 ve 2025
 
-**Canlı site:** <https://ryucel.github.io/kktc-cumhurbaskanligi-secim-raporu/>  
+**2020 Raporu:** <https://ryucel.github.io/kktc-cumhurbaskanligi-secim-raporu/>  
+**2025 Raporu:** <https://ryucel.github.io/kktc-cumhurbaskanligi-secim-raporu/2025.html>  
 **Veri dosyaları:** <https://ryucel.github.io/kktc-cumhurbaskanligi-secim-raporu/veri/>  
 **Depo:** <https://github.com/RYucel/kktc-cumhurbaskanligi-secim-raporu>
 
-Kuzey Kıbrıs 2020 Cumhurbaşkanlığı Seçimi'nin sandık, mahalle, ilçe ve bölge düzeyindeki analizini tek sayfada sunan çevrimdışı çalışan interaktif rapor. 2015, 2020 ve 2025 seçimleri mahalle düzeyinde karşılaştırılır.
+Kuzey Kıbrıs 2020 ve 2025 Cumhurbaşkanlığı Seçimlerinin sandık, mahalle, ilçe ve bölge düzeyindeki analizini iki ayrı sayfada sunan, çevrimdışı çalışan interaktif raporlar. 2020 sayfası 2020'nin iki turunu ve 2015 → 2020 karşılaştırmasını, 2025 sayfası 2025 tek turunu ve 2020 → 2025 karşılaştırmasını içerir.
 
 ## Sitede neler var?
 
-- **2020 1. tur → 2. tur:** 738 sandık, 238 mahalle, 6 ilçe, 19 bölge ve 248 harita poligonu.
-- **2015 → 2020:** 2015 2. tur Akıncı–Eroğlu tablosu ile 2020 2. tur Akıncı–Tatar tablosunun 238 mahallede karşılaştırması.
-- **2020 → 2025:** 2020 2. tur Akıncı–Tatar ile 2025 Erhürman–Tatar sonuçlarının 238 mahallede karşılaştırması.
+- **2020 Raporu (`index.html`) — 1. tur → 2. tur:** 738 sandık, 238 mahalle, 6 ilçe, 19 bölge ve 248 harita poligonu.
+- **2020 Raporu — 2015 → 2020:** 2015 2. tur Akıncı–Eroğlu tablosu ile 2020 2. tur Akıncı–Tatar tablosunun 238 mahallede karşılaştırması.
+- **2025 Raporu (`2025.html`) — tek tur ve 2020 → 2025:** 777 sandık, 8 aday; 2020 2. tur Akıncı–Tatar ile 2025 Erhürman–Tatar sonuçlarının 238 mahallede karşılaştırması.
 - **İnteraktif harita:** mahalle ve bölge seçimi, mahalle detay paneli, harita üzerinde değer taraması.
 - **Analiz görünümleri:** sandık tablosu ve arama, aday oyları, ilçe/bölge dağılımı, katılım–oy payı saçılım grafiği, sıralamalar.
-- **Beş yorum bloğu:** 2020 1. tur → 2. tur; 2015 R2 → 2020 R2 (Akıncı); 2015 R2 → 2020 R2 (Eroğlu → Tatar/UBP); 2020 R2 → 2025 (Erhürman); 2020 R2 → 2025 (Tatar). Yorumların sahibi: `DeepSeek V4.1 Flash 1214 Free`.
+- **Beş yorum bloğu (2020 sayfasında 3, 2025 sayfasında 2):** 2020 1. tur → 2. tur; 2015 R2 → 2020 R2 (Akıncı); 2015 R2 → 2020 R2 (Eroğlu → Tatar/UBP); 2020 R2 → 2025 (Erhürman); 2020 R2 → 2025 (Tatar). Yorumların sahibi: `DeepSeek V4.1 Flash 1214 Free`.
 - **Yöntem, QA ve kaynaklar:** hesaplama kuralları, kapsam dışı belgeler, veri kalitesi uyarıları ve 20 doğrulama kontrolü.
 
-Rapor tek dosyalık bir HTML'dir (`index.html`). Harita, tablolar, grafikler ve yorumlar dosyanın içindedir; sayfa çevrimdışı açılabilir ve gösterim için hiçbir dış kaynak (CDN, font, betik) yüklemez.
+Her rapor tek dosyalık bir HTML'dir (`index.html` ve `2025.html`). Harita, tablolar, grafikler ve yorumlar dosyaların içindedir; sayfalar çevrimdışı açılabilir ve gösterim için hiçbir dış kaynak (CDN, font, betik) yüklemez.
 
 ## Öne çıkan sonuçlar
 
@@ -62,14 +63,14 @@ CSV dosyaları UTF-8 (BOM'lu), virgülle ayrılmış ve başlık satırlıdır. 
 
 ## Yorumların niteliği
 
-Rapordaki beş "Yorum" bloğu model tarafından üretilmiş yorumlardır; resmî bir değerlendirme veya seçim otoritesi görüşü değildir. Bloklarda kullanılan sayılar raporun kendi hesaplarına dayanır ve her bloğun altında `Yorum sahibi: DeepSeek V4.1 Flash 1214 Free` ibaresi yer alır.
+Raporlardaki beş "Yorum" bloğu model tarafından üretilmiş yorumlardır; resmî bir değerlendirme veya seçim otoritesi görüşü değildir. Bloklarda kullanılan sayılar raporun kendi hesaplarına dayanır ve her bloğun altında `Yorum sahibi: DeepSeek V4.1 Flash 1214 Free` ibaresi yer alır.
 
 ## Yeniden yayınlama
 
-Bu depo yayımlanan siteyi içerir: kökte `index.html`, `og.png`, `2020_Secim_Verileri.xlsx`; `veri/` altında CSV/JSON dosyaları ve veri indirme sayfası. GitHub Pages klasik yayını `main` dalının kökünden yapılır; `.nojekyll` dosyası olduğu gibi yayımlanmayı sağlar.
+Bu depo yayımlanan siteyi içerir: kökte `index.html` (2020), `2025.html` (2025), `og.png`, `og-2025.png`, `2020_Secim_Verileri.xlsx`; `veri/` altında CSV/JSON dosyaları ve veri indirme sayfası. GitHub Pages klasik yayını `main` dalının kökünden yapılır; `.nojekyll` dosyası olduğu gibi yayımlanmayı sağlar.
 
 ```bash
 git clone https://github.com/RYucel/kktc-cumhurbaskanligi-secim-raporu.git
 ```
 
-Raporun tamamını çevrimdışı incelemek için `index.html` dosyasını indirip tarayıcıda açmanız yeterlidir. Verileri kendi çalışmanızda kullanırken lütfen rapora ve kaynak belgelere atıf yapın.
+Raporları çevrimdışı incelemek için `index.html` ve `2025.html` dosyalarını aynı klasöre indirip tarayıcıda açmanız yeterlidir. Verileri kendi çalışmanızda kullanırken lütfen rapora ve kaynak belgelere atıf yapın.
