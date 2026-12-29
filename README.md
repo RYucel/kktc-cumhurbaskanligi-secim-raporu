@@ -1,28 +1,35 @@
-# KKTC Cumhurbaşkanlığı Seçim Raporları — 2020 ve 2025
+# KKTC Cumhurbaşkanlığı Seçim Raporları — 2005, 2010, 2020 ve 2025
 
+**2005 Raporu:** <https://ryucel.github.io/kktc-cumhurbaskanligi-secim-raporu/2005.html>  
+**2010 Raporu:** <https://ryucel.github.io/kktc-cumhurbaskanligi-secim-raporu/2010.html>  
 **2020 Raporu:** <https://ryucel.github.io/kktc-cumhurbaskanligi-secim-raporu/>  
 **2025 Raporu:** <https://ryucel.github.io/kktc-cumhurbaskanligi-secim-raporu/2025.html>  
 **Veri dosyaları:** <https://ryucel.github.io/kktc-cumhurbaskanligi-secim-raporu/veri/>  
 **Depo:** <https://github.com/RYucel/kktc-cumhurbaskanligi-secim-raporu>
 
-Kuzey Kıbrıs 2020 ve 2025 Cumhurbaşkanlığı Seçimlerinin sandık, mahalle, ilçe ve bölge düzeyindeki analizini iki ayrı sayfada sunan, çevrimdışı çalışan interaktif raporlar. 2020 sayfası 2020'nin iki turunu ve 2015 → 2020 karşılaştırmasını, 2025 sayfası 2025 tek turunu ve 2020 → 2025 karşılaştırmasını içerir.
+Kuzey Kıbrıs 2005, 2010, 2020 ve 2025 Cumhurbaşkanlığı Seçimlerinin analizini dört ayrı sayfada sunan, çevrimdışı çalışan interaktif raporlar. 2005 ve 2010 mahalle, 2020 ve 2025 ayrıca sandık düzeyindedir. 2010 sayfası 2005 → 2010 karşılaştırmasını içerir. 2020 sayfası 2020'nin iki turunu ve 2015 → 2020 karşılaştırmasını, 2025 sayfası 2025 tek turunu ve 2020 → 2025 karşılaştırmasını içerir.
 
 ## Sitede neler var?
 
+- **2005 Raporu (`2005.html`):** tek tur, 9 aday, 237 mahalle.
+- **2010 Raporu (`2010.html`):** tek tur, 7 aday, 237 mahalle; Talat ve Eroğlu için 2005 → 2010 mahalle karşılaştırması.
 - **2020 Raporu (`index.html`) — 1. tur → 2. tur:** 738 sandık, 238 mahalle, 6 ilçe, 19 bölge ve 248 harita poligonu.
 - **2020 Raporu — 2015 → 2020:** 2015 2. tur Akıncı–Eroğlu tablosu ile 2020 2. tur Akıncı–Tatar tablosunun 238 mahallede karşılaştırması.
 - **2025 Raporu (`2025.html`) — tek tur ve 2020 → 2025:** 777 sandık, 8 aday; 2020 2. tur Akıncı–Tatar ile 2025 Erhürman–Tatar sonuçlarının 238 mahallede karşılaştırması.
 - **İnteraktif harita:** mahalle ve bölge seçimi, mahalle detay paneli, harita üzerinde değer taraması.
 - **Analiz görünümleri:** sandık tablosu ve arama, aday oyları, ilçe/bölge dağılımı, katılım–oy payı saçılım grafiği, sıralamalar.
-- **Beş yorum bloğu (2020 sayfasında 3, 2025 sayfasında 2):** 2020 1. tur → 2. tur; 2015 R2 → 2020 R2 (Akıncı); 2015 R2 → 2020 R2 (Eroğlu → Tatar/UBP); 2020 R2 → 2025 (Erhürman); 2020 R2 → 2025 (Tatar). Yorumların sahibi: `DeepSeek V4.1 Flash 1214 Free`.
+- **2005 ve 2010 yorumları (1 + 2 blok):** 2005 genel; 2005 → 2010 Eroğlu; 2005 → 2010 Talat. Yorumların sahibi: `Claude Opus 5.6`.
+- **2020 ve 2025 yorumları (3 + 2 blok):** 2020 1. tur → 2. tur; 2015 R2 → 2020 R2 (Akıncı); 2015 R2 → 2020 R2 (Eroğlu → Tatar/UBP); 2020 R2 → 2025 (Erhürman); 2020 R2 → 2025 (Tatar). Yorumların sahibi: `DeepSeek V4.1 Flash 1214 Free`.
 - **Yöntem, QA ve kaynaklar:** hesaplama kuralları, kapsam dışı belgeler, veri kalitesi uyarıları ve 20 doğrulama kontrolü.
 
-Her rapor tek dosyalık bir HTML'dir (`index.html` ve `2025.html`). Harita, tablolar, grafikler ve yorumlar dosyaların içindedir; sayfalar çevrimdışı açılabilir ve gösterim için hiçbir dış kaynak (CDN, font, betik) yüklemez.
+Her rapor tek dosyalık bir HTML'dir (`2005.html`, `2010.html`, `index.html`, `2025.html`). Harita, tablolar, grafikler ve yorumlar dosyaların içindedir; sayfalar çevrimdışı açılabilir ve gösterim için hiçbir dış kaynak (CDN, font, betik) yüklemez.
 
 ## Öne çıkan sonuçlar
 
 | Seçim | Sonuç | Katılım |
 |---|---|---|
+| 2005 tek tur | Talat **%55,59** geçerli oy (55.945) - Eroğlu %22,73 (22.874) | %69,58 |
+| 2010 tek tur | Eroğlu **%50,35** geçerli oy (61.422) - Talat %42,87 (52.294) | %76,37 |
 | 2015 2. tur | Akıncı **%60,50** (67.032) — Eroğlu %39,50 (43.763) | %64,12 |
 | 2020 2. tur | Tatar **%51,69** (67.322) — Akıncı %48,31 (62.910) | %67,29 |
 | 2025 tek tur | Erhürman **%62,76** geçerli oy (87.137) — Tatar %35,81 (49.714) | %64,82 |
@@ -38,6 +45,11 @@ Ayrıntılı açıklama ve indirme sayfası: <https://ryucel.github.io/kktc-cumh
 | Dosya | İçerik |
 |---|---|
 | [`2020_Secim_Verileri.xlsx`](2020_Secim_Verileri.xlsx) | Biçimlendirilmiş 10 sayfalık Excel çalışma kitabı |
+| [`2005_2010_Secim_Verileri.xlsx`](2005_2010_Secim_Verileri.xlsx) | 2005 ve 2010 mahalle, karşılaştırma ve aday tabloları |
+| [`veri/2005_mahalle.csv`](veri/2005_mahalle.csv) | 2005 mahalle düzeyinde 237 satır |
+| [`veri/2010_mahalle.csv`](veri/2010_mahalle.csv) | 2010 mahalle düzeyinde 237 satır |
+| [`veri/2005_2010_mahalle.csv`](veri/2005_2010_mahalle.csv) | 2005 → 2010 mahalle karşılaştırması, 237 satır |
+| [`veri/2005_2010_adaylar.csv`](veri/2005_2010_adaylar.csv) | 2005 ve 2010 adayları, 16 satır |
 | [`veri/ozet.json`](veri/ozet.json) | Raporun hesaplanmış özeti, meta veriler, toplamlar, harita metrikleri ve QA kontrolleri |
 | [`veri/2020_sandik.csv`](veri/2020_sandik.csv) | 2020 1. ve 2. tur sandık bazında 738 satır |
 | [`veri/2020_mahalle.csv`](veri/2020_mahalle.csv) | 2020 mahalle düzeyinde 238 satır |
@@ -53,6 +65,7 @@ CSV dosyaları UTF-8 (BOM'lu), virgülle ayrılmış ve başlık satırlıdır. 
 
 ## Kaynaklar, kapsam ve sınırlar
 
+- **2005 ve 2010:** Mahalle düzeyindeki Excel tabloları kullanıldı; sandık kırılımı yoktur. Ülke toplamları YSK ilanlarıyla birebir aynıdır. Dikmen'in YENİ mahallesi bu yıllarda ayrı yazılmadığından 237 mahalle vardır.
 - **2015:** Yalnızca gerçek 2015 `.xls` sandık verisi kullanıldı; yanlış etiketli `Sandik Detaylari.xlsx` (2025 verisi) dışarıda bırakıldı. 2015 için 693 sandık vardır.
 - **2020:** Yalnızca `CUMHURBASKANLIGI` sandık PDF'leri kullanıldı; `REFERANDUM` PDF'leri halk oylaması oldukları için kapsam dışıdır. 2020 için 738 sandık vardır.
 - **2025:** `SANDIK_BAZINDA` PDF'leri (6 ilçe) ve ulusal özet PDF'i kullanıldı; 777 sandık vardır. `Sandik Detaylari.xlsx` yalnızca PDF satır doğrulaması için kullanıldı.
@@ -63,14 +76,14 @@ CSV dosyaları UTF-8 (BOM'lu), virgülle ayrılmış ve başlık satırlıdır. 
 
 ## Yorumların niteliği
 
-Raporlardaki beş "Yorum" bloğu model tarafından üretilmiş yorumlardır; resmî bir değerlendirme veya seçim otoritesi görüşü değildir. Bloklarda kullanılan sayılar raporun kendi hesaplarına dayanır ve her bloğun altında `Yorum sahibi: DeepSeek V4.1 Flash 1214 Free` ibaresi yer alır.
+Raporlardaki sekiz "Yorum" bloğu model tarafından üretilmiş yorumlardır; resmî bir değerlendirme veya seçim otoritesi görüşü değildir. Bloklarda kullanılan sayılar raporun kendi hesaplarına dayanır ve her bloğun altında yorumun sahibi yazar: 2005 ve 2010 için `Claude Opus 5.6`, 2020 ve 2025 için `DeepSeek V4.1 Flash 1214 Free`.
 
 ## Yeniden yayınlama
 
-Bu depo yayımlanan siteyi içerir: kökte `index.html` (2020), `2025.html` (2025), `og.png`, `og-2025.png`, `2020_Secim_Verileri.xlsx`; `veri/` altında CSV/JSON dosyaları ve veri indirme sayfası. GitHub Pages klasik yayını `main` dalının kökünden yapılır; `.nojekyll` dosyası olduğu gibi yayımlanmayı sağlar.
+Bu depo yayımlanan siteyi içerir: kökte `2005.html`, `2010.html`, `index.html` (2020), `2025.html` (2025), `og.png`, `og-2025.png`, `og-2005.png`, `og-2010.png`, `2020_Secim_Verileri.xlsx`, `2005_2010_Secim_Verileri.xlsx`; `veri/` altında CSV/JSON dosyaları ve veri indirme sayfası. GitHub Pages klasik yayını `main` dalının kökünden yapılır; `.nojekyll` dosyası olduğu gibi yayımlanmayı sağlar.
 
 ```bash
 git clone https://github.com/RYucel/kktc-cumhurbaskanligi-secim-raporu.git
 ```
 
-Raporları çevrimdışı incelemek için `index.html` ve `2025.html` dosyalarını aynı klasöre indirip tarayıcıda açmanız yeterlidir. Verileri kendi çalışmanızda kullanırken lütfen rapora ve kaynak belgelere atıf yapın.
+Raporları çevrimdışı incelemek için dört HTML dosyasını aynı klasöre indirip tarayıcıda açmanız yeterlidir. Verileri kendi çalışmanızda kullanırken lütfen rapora ve kaynak belgelere atıf yapın.

@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTAiIGZpbGw9IiNmZmYyMDAiLz48cmVjdCB4PSIxMyIgeT0iMTMiIHdpZHRoPSIzOCIgaGVpZ2h0PSIzOCIgcng9IjQiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzFhMWExOCIgc3Ryb2tlLXdpZHRoPSI1Ii8+PHBhdGggZD0iTTIxIDMzbDggOSAxNS0xOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMWExYTE4IiBzdHJva2Utd2lkdGg9IjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjwvc3ZnPg==">
-<title>Veri Dosyaları · 2020 ve 2025 Cumhurbaşkanlığı Seçim Raporları</title>
-<meta name="description" content="2020 ve 2025 Cumhurbaşkanlığı Seçim Raporları'nın CSV, JSON ve XLSX veri dosyaları: 738 + 777 sandık, 238 mahalle, adaylar, 2015/2020/2025 karşılaştırmaları.">
+<title>Veri Dosyaları · 2005–2025 Cumhurbaşkanlığı Seçim Raporları</title>
+<meta name="description" content="2005, 2010, 2020 ve 2025 Cumhurbaşkanlığı Seçim Raporları'nın CSV, JSON ve XLSX veri dosyaları: mahalle ve sandık sonuçları, adaylar ve yıllar arası karşılaştırmalar.">
 <style>
 :root{--bg-paper:#fafaf7;--bg-surface:#ffffff;--bg-subtle:#f1efe7;--ink:#1a1a18;--ink-muted:#6f6e67;--ink-sec:#45443f;--border:#d8d4c8;--yellow:#fff200;--teal:#0f5e4e;--red:#991b1b;--soft-red:#fdeceb}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -66,18 +66,20 @@ footer a{color:var(--ink-sec);font-weight:700}
   <div>
     <span class="kicker">AÇIK VERİ · İNDİRİLEBİLİR DOSYALAR</span>
     <h1>Raporun veri dosyaları</h1>
-    <p class="sub">2020 (1. ve 2. tur) ve 2025 (tek tur) Cumhurbaşkanlığı Seçimleri; 2015 → 2020 ve 2020 → 2025 mahalle karşılaştırmaları, sandık, mahalle, ilçe ve aday tabloları ile özet JSON.</p>
+    <p class="sub">2005, 2010, 2020 ve 2025 Cumhurbaşkanlığı Seçimleri; 2005 → 2010, 2015 → 2020 ve 2020 → 2025 mahalle karşılaştırmaları. 2005 ve 2010 mahalle, 2020 ve 2025 ayrıca sandık düzeyindedir.</p>
   </div>
   <div class="backs">
-    <a class="back" href="../index.html">← 2020 Raporu</a>
-    <a class="back alt" href="../2025.html">← 2025 Raporu</a>
+    <a class="back alt" href="../2005.html">2005 Raporu</a>
+    <a class="back alt" href="../2010.html">2010 Raporu</a>
+    <a class="back alt" href="../index.html">2020 Raporu</a>
+    <a class="back alt" href="../2025.html">2025 Raporu</a>
   </div>
 </header>
 <div class="cards">
   <div class="card"><div class="v">738</div><div class="l">2020 sandık (1. + 2. tur)</div></div>
   <div class="card"><div class="v">777</div><div class="l">2025 tek tur sandık</div></div>
   <div class="card"><div class="v">238</div><div class="l">mahalle · 6 ilçe · 19 bölge</div></div>
-  <div class="card"><div class="v">9 CSV · JSON · XLSX</div><div class="l">indirilebilir dosya</div></div>
+  <div class="card"><div class="v">13 CSV · JSON · XLSX</div><div class="l">indirilebilir dosya</div></div>
 </div>
 <section>
   <h2>CSV ve JSON dosyaları</h2>
@@ -85,6 +87,10 @@ footer a{color:var(--ink-sec);font-weight:700}
     <table>
       <thead><tr><th>Dosya</th><th>İçerik</th><th class="num">Satır</th><th class="num">Sütun</th><th class="num">Boyut</th></tr></thead>
       <tbody>
+        <tr><td class="file"><a href="2005_mahalle.csv" download>2005_mahalle.csv</a></td><td class="desc">2005 tek tur (17 Nisan 2005) — mahalle düzeyinde 9 adayın oyu ve payı, katılım (237 mahalle)</td><td class="num">237</td><td class="num">30</td><td class="num">38,2 KB</td></tr>
+        <tr><td class="file"><a href="2010_mahalle.csv" download>2010_mahalle.csv</a></td><td class="desc">2010 tek tur (18 Nisan 2010) — mahalle düzeyinde 7 adayın oyu ve payı, katılım (237 mahalle)</td><td class="num">237</td><td class="num">26</td><td class="num">36,6 KB</td></tr>
+        <tr><td class="file"><a href="2005_2010_mahalle.csv" download>2005_2010_mahalle.csv</a></td><td class="desc">2005 → 2010 — Talat ve Eroğlu için mahalle karşılaştırması (237 mahalle)</td><td class="num">237</td><td class="num">27</td><td class="num">39,5 KB</td></tr>
+        <tr><td class="file"><a href="2005_2010_adaylar.csv" download>2005_2010_adaylar.csv</a></td><td class="desc">2005 ve 2010 adaylarının oyu ve geçerli oy payı (9 + 7 aday)</td><td class="num">16</td><td class="num">5</td><td class="num">0,7 KB</td></tr>
         <tr><td class="file"><a href="2020_sandik.csv" download>2020_sandik.csv</a></td><td class="desc">2020 1. ve 2. tur — sandık bazında kayıtlı, kullanan, geçerli/geçersiz, aday oyları, katılım ve iki aday payı (738 sandık)</td><td class="num">738</td><td class="num">49</td><td class="num">178,6 KB</td></tr>
         <tr><td class="file"><a href="2020_mahalle.csv" download>2020_mahalle.csv</a></td><td class="desc">2020 1. ve 2. tur — mahalle düzeyinde toplamlar, aday oyları ve oranlar (238 mahalle)</td><td class="num">238</td><td class="num">53</td><td class="num">64,0 KB</td></tr>
         <tr><td class="file"><a href="2020_ilce.csv" download>2020_ilce.csv</a></td><td class="desc">2020 1. ve 2. tur — 6 ilçe toplamı, katılım ve iki aday payı</td><td class="num">6</td><td class="num">26</td><td class="num">1,4 KB</td></tr>
@@ -101,7 +107,11 @@ footer a{color:var(--ink-sec);font-weight:700}
   <p class="note"><b>Biçim:</b> CSV dosyaları UTF-8 (BOM'lu), virgül ayraçlı ve başlık satırlıdır; Excel'de doğrudan açılır. Sayısal ifadeler resmî kaynak toplamlarından hesaplanmıştır; ilçe ve ülke toplamları sum/sum'dur, oranların ortalaması alınmaz. Özet JSON, raporun taşıdığı tüm metrikleri ve doğrulama sonuçlarını içerir.</p>
 </section>
 <section>
-  <h2>Excel çalışma kitabı</h2>
+  <h2>Excel çalışma kitapları</h2>
+  <div class="xlsx-box" style="margin-bottom:10px">
+    <div class="xlsx-head"><a class="xlsx-link" href="../2005_2010_Secim_Verileri.xlsx" download>2005_2010_Secim_Verileri.xlsx</a><span class="desc">126,1 KB · 5 sayfa</span></div>
+    <div class="chips"><span class="chip">2005_Mahalle <span>237 satır</span></span><span class="chip">2010_Mahalle <span>237 satır</span></span><span class="chip">2005_2010_Mahalle <span>237 satır</span></span><span class="chip">2005_2010_Adaylar <span>16 satır</span></span><span class="chip">Yontem <span>11 satır</span></span></div>
+  </div>
   <div class="xlsx-box">
     <div class="xlsx-head"><a class="xlsx-link" href="../2020_Secim_Verileri.xlsx" download>2020_Secim_Verileri.xlsx</a><span class="desc">502,0 KB · 10 sayfa</span></div>
     <div class="chips"><span class="chip">2020_Sandik <span>738 satır</span></span><span class="chip">2020_Mahalle <span>238 satır</span></span><span class="chip">2020_Ilce <span>6 satır</span></span><span class="chip">2015_2020_Mahalle <span>238 satır</span></span><span class="chip">2020_Adaylar <span>22 satır</span></span><span class="chip">2025_Sandik <span>777 satır</span></span><span class="chip">2025_Mahalle <span>238 satır</span></span><span class="chip">2025_2020_Mahalle <span>238 satır</span></span><span class="chip">2025_Adaylar <span>8 satır</span></span><span class="chip">Yontem <span>73 satır</span></span></div>
@@ -119,8 +129,8 @@ footer a{color:var(--ink-sec);font-weight:700}
   <div class="warn"><b>Veri kalitesi:</b> Bazı sandık satırları kaynak belgelerdeki tutarsızlıklar nedeniyle uyarılıdır (ör. 2020 1. tur Girne 49 Dikmen-Güngör; 2025 Lefkoşa 116 Göçmenköy ve Girne 42 Dikmen-Güngör). Hiçbir satır silinmemiş veya düzeltilmemiştir; ayrıntılar raporda ve <code>ozet.json</code> içindeki QA kayıtlarındadır.</div>
 </section>
 <footer>
-  <span>KKTC Cumhurbaşkanlığı Seçim Raporları (2020 &amp; 2025) · veri dosyaları</span>
-  <span><a href="../index.html">2020 Raporu</a> · <a href="../2025.html">2025 Raporu</a></span>
+  <span>KKTC Cumhurbaşkanlığı Seçim Raporları (2005–2025) · veri dosyaları</span>
+  <span><a href="../2005.html">2005</a> · <a href="../2010.html">2010</a> · <a href="../index.html">2020</a> · <a href="../2025.html">2025</a></span>
 </footer>
 </div>
 </body>
